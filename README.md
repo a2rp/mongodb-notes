@@ -63,3 +63,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 028 - Review MongoDB with a Solved Exam](./chapters/028-review-with-a-solved-mongodb-exam.md)
 
 - [Chapter 029 - Practice with Solved MongoDB Exercises](./chapters/029-practice-with-solved-mongodb-exercises.md)
+
+- [Chapter 030 - Follow a Structured MongoDB Syllabus](./chapters/030-follow-a-mongodb-syllabus.md)
