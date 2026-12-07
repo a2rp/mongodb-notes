@@ -27,3 +27,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 010 - Filter Data with Query Operators](./chapters/010-010-filter-with-query-operators.md)
 
 - [Chapter 011 - Change Fields with Update Operators](./chapters/011-update-with-field-operators.md)
+
+- [Chapter 012 - Build an Aggregation Pipeline](./chapters/012-build-an-aggregation-pipeline.md)
