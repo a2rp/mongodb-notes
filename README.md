@@ -55,3 +55,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 024 - Understand the Former HTTP Data API](./chapters/024-understand-http-data-api-status.md)
 
 - [Chapter 025 - Connect Applications with MongoDB Drivers](./chapters/025-connect-through-database-drivers.md)
+
+- [Chapter 026 - Connect to MongoDB from Node.js](./chapters/026-connect-to-mongodb-from-nodejs.md)
