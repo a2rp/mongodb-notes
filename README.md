@@ -91,3 +91,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 042 - Use Bulk Writes and Retry Safely](./chapters/042-use-bulk-writes-and-retry-safely.md)
 
 - [Chapter 043 - Shape and Branch Aggregation Pipelines](./chapters/043-use-more-aggregation-stages.md)
+
+- [Chapter 044 - Use TTL, Time-Series Collections, and Change Streams](./chapters/044-use-ttl-timeseries-and-change-streams.md)
