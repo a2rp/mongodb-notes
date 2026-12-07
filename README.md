@@ -53,3 +53,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 023 - Validate Document Shapes](./chapters/023-validate-document-shapes.md)
 
 - [Chapter 024 - Understand the Former HTTP Data API](./chapters/024-understand-http-data-api-status.md)
+
+- [Chapter 025 - Connect Applications with MongoDB Drivers](./chapters/025-connect-through-database-drivers.md)
