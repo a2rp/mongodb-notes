@@ -81,3 +81,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 037 - Secure MongoDB Access](./chapters/037-secure-mongodb-access.md)
 
 - [Chapter 038 - Understand Replica Sets and Availability](./chapters/038-understand-replica-sets-and-availability.md)
+
+- [Chapter 039 - Back Up and Restore Data](./chapters/039-back-up-and-restore-data.md)
