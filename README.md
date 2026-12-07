@@ -51,3 +51,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 022 - Index and Search Data](./chapters/022-index-and-search-data.md)
 
 - [Chapter 023 - Validate Document Shapes](./chapters/023-validate-document-shapes.md)
+
+- [Chapter 024 - Understand the Former HTTP Data API](./chapters/024-understand-http-data-api-status.md)
