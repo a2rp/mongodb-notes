@@ -31,3 +31,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 012 - Build an Aggregation Pipeline](./chapters/012-build-an-aggregation-pipeline.md)
 
 - [Chapter 013 - Summarize Documents with Group](./chapters/013-summarize-records-with-group.md)
+
+- [Chapter 014 - Limit Aggregation Results](./chapters/014-limit-aggregation-results.md)
