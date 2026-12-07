@@ -1,0 +1,9 @@
+# MongoDB Notes
+
+A beginner-friendly study path for MongoDB concepts, mongosh workflows, aggregation, indexes, validation, application access, and review practice. Examples use a small learning database named **school** with collections such as **students**, **courses**, and **enrollments**.
+
+Each chapter explains a topic in plain language, shows practical examples, and includes solved exercises and a solved coding challenge. Practice in a disposable database. Check the filter before changing or deleting records, and keep credentials out of source files.
+
+## Chapters
+
+- [Chapter 001 - Build a Practical MongoDB Learning Path](./chapters/001-001-follow-the-mongodb-learning-path.md)
