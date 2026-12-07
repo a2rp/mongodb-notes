@@ -19,3 +19,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 006 - Insert One or Many Documents](./chapters/006-006-insert-documents.md)
 
 - [Chapter 007 - Find Documents and Choose Returned Fields](./chapters/007-007-find-and-project-documents.md)
+
+- [Chapter 008 - Update Documents Safely](./chapters/008-008-update-documents.md)
