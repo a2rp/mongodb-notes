@@ -33,3 +33,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 013 - Summarize Documents with Group](./chapters/013-summarize-records-with-group.md)
 
 - [Chapter 014 - Limit Aggregation Results](./chapters/014-limit-aggregation-results.md)
+
+- [Chapter 015 - Choose and Compute Fields with Project](./chapters/015-shape-results-with-project.md)
