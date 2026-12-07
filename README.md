@@ -95,3 +95,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 044 - Use TTL, Time-Series Collections, and Change Streams](./chapters/044-use-ttl-timeseries-and-change-streams.md)
 
 - [Chapter 045 - Import and Export Data](./chapters/045-import-and-export-data.md)
+
+- [Chapter 046 - Test and Operate MongoDB Applications](./chapters/046-test-and-operate-mongodb-applications.md)
