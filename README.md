@@ -61,3 +61,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 027 - Visualize Data with MongoDB Charts](./chapters/027-visualize-data-with-charts.md)
 
 - [Chapter 028 - Review MongoDB with a Solved Exam](./chapters/028-review-with-a-solved-mongodb-exam.md)
+
+- [Chapter 029 - Practice with Solved MongoDB Exercises](./chapters/029-practice-with-solved-mongodb-exercises.md)
