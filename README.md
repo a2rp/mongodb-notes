@@ -23,3 +23,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 008 - Update Documents Safely](./chapters/008-008-update-documents.md)
 
 - [Chapter 009 - Delete Matching Documents Carefully](./chapters/009-009-delete-documents.md)
+
+- [Chapter 010 - Filter Data with Query Operators](./chapters/010-010-filter-with-query-operators.md)
