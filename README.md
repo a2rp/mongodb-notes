@@ -15,3 +15,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 004 - Create and Select a Database](./chapters/004-004-create-and-select-a-database.md)
 
 - [Chapter 005 - Create and Configure Collections](./chapters/005-005-create-a-collection.md)
+
+- [Chapter 006 - Insert One or Many Documents](./chapters/006-006-insert-documents.md)
