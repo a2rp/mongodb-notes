@@ -35,3 +35,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 014 - Limit Aggregation Results](./chapters/014-limit-aggregation-results.md)
 
 - [Chapter 015 - Choose and Compute Fields with Project](./chapters/015-shape-results-with-project.md)
+
+- [Chapter 016 - Sort Aggregation Results](./chapters/016-sort-aggregation-results.md)
