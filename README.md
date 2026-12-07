@@ -21,3 +21,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 007 - Find Documents and Choose Returned Fields](./chapters/007-007-find-and-project-documents.md)
 
 - [Chapter 008 - Update Documents Safely](./chapters/008-008-update-documents.md)
+
+- [Chapter 009 - Delete Matching Documents Carefully](./chapters/009-009-delete-documents.md)
