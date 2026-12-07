@@ -25,3 +25,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 009 - Delete Matching Documents Carefully](./chapters/009-009-delete-documents.md)
 
 - [Chapter 010 - Filter Data with Query Operators](./chapters/010-010-filter-with-query-operators.md)
+
+- [Chapter 011 - Change Fields with Update Operators](./chapters/011-update-with-field-operators.md)
