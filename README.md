@@ -37,3 +37,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 015 - Choose and Compute Fields with Project](./chapters/015-shape-results-with-project.md)
 
 - [Chapter 016 - Sort Aggregation Results](./chapters/016-sort-aggregation-results.md)
+
+- [Chapter 017 - Filter Pipeline Input with Match](./chapters/017-filter-aggregation-input.md)
