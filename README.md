@@ -67,3 +67,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 030 - Follow a Structured MongoDB Syllabus](./chapters/030-follow-a-mongodb-syllabus.md)
 
 - [Chapter 031 - Plan a Four-Week MongoDB Study Schedule](./chapters/031-plan-a-four-week-mongodb-study-schedule.md)
+
+- [Chapter 032 - Design Document Data Models](./chapters/032-design-document-data-models.md)
