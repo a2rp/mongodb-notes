@@ -85,3 +85,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 039 - Back Up and Restore Data](./chapters/039-back-up-and-restore-data.md)
 
 - [Chapter 040 - Understand Sharding and Horizontal Scaling](./chapters/040-understand-sharding-and-scale.md)
+
+- [Chapter 041 - Paginate Results with Cursors](./chapters/041-paginate-results-with-cursors.md)
