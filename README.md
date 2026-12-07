@@ -45,3 +45,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 019 - Count Documents and Group Results](./chapters/019-count-documents-and-groups.md)
 
 - [Chapter 020 - Join Collections with Lookup](./chapters/020-join-collections-with-lookup.md)
+
+- [Chapter 021 - Save Pipeline Results with Out](./chapters/021-write-results-with-out.md)
