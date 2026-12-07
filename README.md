@@ -83,3 +83,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 038 - Understand Replica Sets and Availability](./chapters/038-understand-replica-sets-and-availability.md)
 
 - [Chapter 039 - Back Up and Restore Data](./chapters/039-back-up-and-restore-data.md)
+
+- [Chapter 040 - Understand Sharding and Horizontal Scaling](./chapters/040-understand-sharding-and-scale.md)
