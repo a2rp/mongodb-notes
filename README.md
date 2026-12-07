@@ -73,3 +73,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 033 - Understand BSON Types and Null Values](./chapters/033-understand-bson-types-and-null.md)
 
 - [Chapter 034 - Design and Maintain Indexes](./chapters/034-design-and-maintain-indexes.md)
+
+- [Chapter 035 - Read Query Plans and Improve Performance](./chapters/035-read-query-plans-and-performance.md)
