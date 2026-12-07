@@ -7,3 +7,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 ## Chapters
 
 - [Chapter 001 - Build a Practical MongoDB Learning Path](./chapters/001-001-follow-the-mongodb-learning-path.md)
+
+- [Chapter 002 - Understand MongoDB and Get Started](./chapters/002-002-get-started-with-mongodb.md)
