@@ -12,7 +12,7 @@ db.students.insertMany([
 ])
 ~~~
 
-### Exercise set - solved
+### Exercises - solved
 
 1. **Find active web learners.**  
    **Solution:** db.students.find({ active: true, track: "web" }).
@@ -27,7 +27,7 @@ db.students.insertMany([
 6. **Remove only one test record by identifier.**  
    **Solution:** First inspect the document and its _id, then call deleteOne({ _id: inspectedId }).
 
-### Solved coding challenge
+### Coding challenge - solved
 
 **Challenge:** Report average score and learner count by track, highest average first.
 

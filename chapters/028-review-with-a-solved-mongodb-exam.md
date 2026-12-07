@@ -3,7 +3,7 @@
 
 Answer each question before reading its solution. The tasks use the school database and emphasize safe choices.
 
-### Questions and solutions
+### Exercises and questions - solved
 
 1. **What are the main parts of the MongoDB document hierarchy?**  
    **Solution:** Deployment, database, collection, and document. A document contains fields and values.
@@ -30,7 +30,7 @@ Answer each question before reading its solution. The tasks use the school datab
 12. **What is a safe deployment pattern?**  
     **Solution:** A trusted application server authenticates and authorizes requests, then uses a least-privilege driver account.
 
-### Solved coding challenge
+### Coding challenge - solved
 
 **Challenge:** Produce a top-five course report with enrollment totals, but only for active enrollments.
 
