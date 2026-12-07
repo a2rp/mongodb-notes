@@ -93,3 +93,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 043 - Shape and Branch Aggregation Pipelines](./chapters/043-use-more-aggregation-stages.md)
 
 - [Chapter 044 - Use TTL, Time-Series Collections, and Change Streams](./chapters/044-use-ttl-timeseries-and-change-streams.md)
+
+- [Chapter 045 - Import and Export Data](./chapters/045-import-and-export-data.md)
