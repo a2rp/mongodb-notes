@@ -71,3 +71,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 032 - Design Document Data Models](./chapters/032-design-document-data-models.md)
 
 - [Chapter 033 - Understand BSON Types and Null Values](./chapters/033-understand-bson-types-and-null.md)
+
+- [Chapter 034 - Design and Maintain Indexes](./chapters/034-design-and-maintain-indexes.md)
