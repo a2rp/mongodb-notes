@@ -75,3 +75,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 034 - Design and Maintain Indexes](./chapters/034-design-and-maintain-indexes.md)
 
 - [Chapter 035 - Read Query Plans and Improve Performance](./chapters/035-read-query-plans-and-performance.md)
+
+- [Chapter 036 - Use Atomic Writes and Transactions](./chapters/036-use-atomic-writes-and-transactions.md)
