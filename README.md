@@ -65,3 +65,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 029 - Practice with Solved MongoDB Exercises](./chapters/029-practice-with-solved-mongodb-exercises.md)
 
 - [Chapter 030 - Follow a Structured MongoDB Syllabus](./chapters/030-follow-a-mongodb-syllabus.md)
+
+- [Chapter 031 - Plan a Four-Week MongoDB Study Schedule](./chapters/031-plan-a-four-week-mongodb-study-schedule.md)
