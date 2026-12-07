@@ -29,3 +29,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 011 - Change Fields with Update Operators](./chapters/011-update-with-field-operators.md)
 
 - [Chapter 012 - Build an Aggregation Pipeline](./chapters/012-build-an-aggregation-pipeline.md)
+
+- [Chapter 013 - Summarize Documents with Group](./chapters/013-summarize-records-with-group.md)
