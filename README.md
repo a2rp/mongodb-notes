@@ -43,3 +43,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 018 - Add Computed Fields with Add Fields](./chapters/018-add-computed-fields.md)
 
 - [Chapter 019 - Count Documents and Group Results](./chapters/019-count-documents-and-groups.md)
+
+- [Chapter 020 - Join Collections with Lookup](./chapters/020-join-collections-with-lookup.md)
