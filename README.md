@@ -77,3 +77,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 035 - Read Query Plans and Improve Performance](./chapters/035-read-query-plans-and-performance.md)
 
 - [Chapter 036 - Use Atomic Writes and Transactions](./chapters/036-use-atomic-writes-and-transactions.md)
+
+- [Chapter 037 - Secure MongoDB Access](./chapters/037-secure-mongodb-access.md)
