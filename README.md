@@ -47,3 +47,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 020 - Join Collections with Lookup](./chapters/020-join-collections-with-lookup.md)
 
 - [Chapter 021 - Save Pipeline Results with Out](./chapters/021-write-results-with-out.md)
+
+- [Chapter 022 - Index and Search Data](./chapters/022-index-and-search-data.md)
