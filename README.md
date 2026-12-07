@@ -6,25 +6,25 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 
 ## Chapters
 
-- [Chapter 001 - Build a Practical MongoDB Learning Path](./chapters/001-001-follow-the-mongodb-learning-path.md)
+- [Chapter 001 - Build a Practical MongoDB Learning Path](./chapters/001-follow-the-mongodb-learning-path.md)
 
-- [Chapter 002 - Understand MongoDB and Get Started](./chapters/002-002-get-started-with-mongodb.md)
+- [Chapter 002 - Understand MongoDB and Get Started](./chapters/002-get-started-with-mongodb.md)
 
-- [Chapter 003 - Use MongoDB Query and Command Patterns](./chapters/003-003-use-the-mongodb-query-api.md)
+- [Chapter 003 - Use MongoDB Query and Command Patterns](./chapters/003-use-the-mongodb-query-api.md)
 
-- [Chapter 004 - Create and Select a Database](./chapters/004-004-create-and-select-a-database.md)
+- [Chapter 004 - Create and Select a Database](./chapters/004-create-and-select-a-database.md)
 
-- [Chapter 005 - Create and Configure Collections](./chapters/005-005-create-a-collection.md)
+- [Chapter 005 - Create and Configure Collections](./chapters/005-create-a-collection.md)
 
-- [Chapter 006 - Insert One or Many Documents](./chapters/006-006-insert-documents.md)
+- [Chapter 006 - Insert One or Many Documents](./chapters/006-insert-documents.md)
 
-- [Chapter 007 - Find Documents and Choose Returned Fields](./chapters/007-007-find-and-project-documents.md)
+- [Chapter 007 - Find Documents and Choose Returned Fields](./chapters/007-find-and-project-documents.md)
 
-- [Chapter 008 - Update Documents Safely](./chapters/008-008-update-documents.md)
+- [Chapter 008 - Update Documents Safely](./chapters/008-update-documents.md)
 
-- [Chapter 009 - Delete Matching Documents Carefully](./chapters/009-009-delete-documents.md)
+- [Chapter 009 - Delete Matching Documents Carefully](./chapters/009-delete-documents.md)
 
-- [Chapter 010 - Filter Data with Query Operators](./chapters/010-010-filter-with-query-operators.md)
+- [Chapter 010 - Filter Data with Query Operators](./chapters/010-filter-with-query-operators.md)
 
 - [Chapter 011 - Change Fields with Update Operators](./chapters/011-update-with-field-operators.md)
 
