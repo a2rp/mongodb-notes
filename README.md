@@ -41,3 +41,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 017 - Filter Pipeline Input with Match](./chapters/017-filter-aggregation-input.md)
 
 - [Chapter 018 - Add Computed Fields with Add Fields](./chapters/018-add-computed-fields.md)
+
+- [Chapter 019 - Count Documents and Group Results](./chapters/019-count-documents-and-groups.md)
