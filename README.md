@@ -87,3 +87,5 @@ Each chapter explains a topic in plain language, shows practical examples, and i
 - [Chapter 040 - Understand Sharding and Horizontal Scaling](./chapters/040-understand-sharding-and-scale.md)
 
 - [Chapter 041 - Paginate Results with Cursors](./chapters/041-paginate-results-with-cursors.md)
+
+- [Chapter 042 - Use Bulk Writes and Retry Safely](./chapters/042-use-bulk-writes-and-retry-safely.md)
