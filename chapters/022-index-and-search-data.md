@@ -57,3 +57,7 @@ db.students.find({ email: "mira@example.invalid" }).explain("executionStats")
 ~~~
 
 The invalid example domain is reserved for learning and is not a real address.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB indexes](https://www.mongodb.com/docs/manual/indexes/); [Explain results](https://www.mongodb.com/docs/manual/reference/explain-results/)

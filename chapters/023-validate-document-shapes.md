@@ -77,3 +77,7 @@ db.createCollection("courses", {
 ~~~
 
 Try a valid document and a document missing code in a test database to confirm the rule.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

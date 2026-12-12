@@ -63,3 +63,7 @@ db.students.find({}, { _id: 0, name: 1, age: 1, track: 1 })
 ~~~
 
 The final query checks the inserted records while hiding generated identifiers from the display.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

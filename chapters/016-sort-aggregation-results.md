@@ -58,3 +58,7 @@ db.orders.aggregate([
 ~~~
 
 The filter narrows the data, the sort defines newest order, and the limit selects ten.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB aggregation](https://www.mongodb.com/docs/manual/aggregation/)

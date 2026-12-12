@@ -61,3 +61,7 @@ db.students.find({
 ~~~
 
 Separate fields combine as AND, while $all checks all required array values.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

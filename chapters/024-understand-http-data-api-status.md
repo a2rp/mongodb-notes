@@ -50,3 +50,7 @@ This sketch is not a complete production server. Add authentication, authorizati
 **Challenge:** Design a safe read path for showing a course by code.
 
 **Solution:** The client requests an application route such as GET /api/courses/DB101. The server authenticates the user, validates the code format, queries courses through the driver, returns only approved fields, and maps missing records to a not-found response. The database URI remains server-side.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

@@ -58,3 +58,7 @@ show collections
 ~~~
 
 The collection is explicitly created, so the database is stored even before course records are inserted.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

@@ -74,3 +74,7 @@ db.orders.aggregate([
 ~~~
 
 The final projection exposes only the fields needed by the report.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

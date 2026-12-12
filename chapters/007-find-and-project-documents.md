@@ -67,3 +67,7 @@ db.students.find(
 ~~~
 
 The filter, projection, sort, and limit each have one clear job.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

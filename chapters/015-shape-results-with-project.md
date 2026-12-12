@@ -60,3 +60,7 @@ db.orders.aggregate([
 ~~~
 
 The original amount remains visible beside the computed fee.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

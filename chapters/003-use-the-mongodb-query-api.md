@@ -62,3 +62,7 @@ db.students.countDocuments(filter);
 ~~~
 
 The same named filter can be reused for a read and a count.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

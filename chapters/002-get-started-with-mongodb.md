@@ -70,3 +70,7 @@ db.students.find(
 ~~~
 
 The dot path addresses a nested field, and the projection limits the returned fields.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

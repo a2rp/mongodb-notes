@@ -57,3 +57,7 @@ db.orders.aggregate([
 ~~~
 
 The second match filters the grouped summary documents, not the original orders.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB aggregation](https://www.mongodb.com/docs/manual/aggregation/)

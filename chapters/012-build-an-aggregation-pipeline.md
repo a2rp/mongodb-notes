@@ -60,3 +60,7 @@ db.orders.aggregate([
 ~~~
 
 The pipeline first filters, then chooses fields, then orders the output.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB aggregation](https://www.mongodb.com/docs/manual/aggregation/)

@@ -63,3 +63,7 @@ db.delivered_order_summary.find()
 ~~~
 
 Test the pipeline without the final stage before using it on any valuable database.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

@@ -69,3 +69,7 @@ db.courses.insertOne({ code: "JS201", title: "JavaScript Basics" })
 ~~~
 
 The insert supplies the required field with the expected BSON type.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

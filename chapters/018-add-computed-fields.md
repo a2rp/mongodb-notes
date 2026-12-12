@@ -57,3 +57,7 @@ db.students.aggregate([
 ~~~
 
 The comparison expression produces true or false for each result document.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

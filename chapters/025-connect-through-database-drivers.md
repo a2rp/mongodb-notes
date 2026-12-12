@@ -49,3 +49,7 @@ Log enough to diagnose a failure, but do not log secrets or sensitive document c
 **Challenge:** Write the basic steps for a one-time import script.
 
 **Solution:** Read the URI from an environment variable, create the driver client, connect, insert validated documents, report a count without exposing document contents, and close the client in a finally block. If an operation fails, return a nonzero process status.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

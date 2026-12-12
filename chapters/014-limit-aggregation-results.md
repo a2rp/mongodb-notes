@@ -51,3 +51,7 @@ db.orders.aggregate([
 ~~~
 
 The group creates per-customer totals before sorting and limiting.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB aggregation](https://www.mongodb.com/docs/manual/aggregation/)

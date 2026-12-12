@@ -54,3 +54,7 @@ db.orders.aggregate([
 ~~~
 
 The match stage defines which orders count before the summary is calculated.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB aggregation](https://www.mongodb.com/docs/manual/aggregation/)

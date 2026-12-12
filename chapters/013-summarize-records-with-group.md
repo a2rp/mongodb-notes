@@ -72,3 +72,7 @@ db.orders.aggregate([
 ~~~
 
 The result contains one summary per customer, ordered by total sales.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB aggregation](https://www.mongodb.com/docs/manual/aggregation/)

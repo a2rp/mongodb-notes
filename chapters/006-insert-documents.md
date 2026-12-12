@@ -62,3 +62,7 @@ db.courses.find({ code: { $in: ["DB101", "DB201"] } })
 ~~~
 
 The final query confirms the batch and demonstrates membership filtering.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

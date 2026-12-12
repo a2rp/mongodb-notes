@@ -56,3 +56,7 @@ db.students.deleteMany(filter);
 ~~~
 
 Do not run the deletion until the preview is correct.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

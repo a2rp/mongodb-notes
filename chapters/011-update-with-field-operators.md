@@ -66,3 +66,7 @@ db.students.updateOne(
 ~~~
 
 Check matchedCount in the returned result to confirm the filter found a student.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)
