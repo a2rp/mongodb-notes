@@ -155,3 +155,7 @@ db.products.find({ category: "books", status: "published" })
 ~~~
 
 The unique SKU index protects data integrity. The partial index focuses on published products and supports the category plus newest-first query. The TTL index eventually removes old sessions; application behavior must not depend on exact-second deletion.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB indexes](https://www.mongodb.com/docs/manual/indexes/); [Explain results](https://www.mongodb.com/docs/manual/reference/explain-results/)

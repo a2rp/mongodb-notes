@@ -69,3 +69,7 @@ console.log(courses.map((course) => course.code));
 ~~~
 
 Run the query after connecting, and close the client in the script's finally block.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB Node.js driver](https://www.mongodb.com/docs/drivers/node/current/); [Node.js guide](https://nodejs.org/en/learn)

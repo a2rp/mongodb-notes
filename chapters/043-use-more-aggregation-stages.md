@@ -172,3 +172,7 @@ db.products.aggregate([
 ~~~
 
 The shared `$match` limits input to published products. The item branch sorts, limits, and shapes the page, while the total branch counts every matching product.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB aggregation](https://www.mongodb.com/docs/manual/aggregation/)

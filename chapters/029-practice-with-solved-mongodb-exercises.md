@@ -48,3 +48,7 @@ db.students.aggregate([
 ~~~
 
 The answer groups once per track, calculates two measures, orders the summaries, and returns readable names.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

@@ -209,3 +209,7 @@ db.savedBooks.insertOne({
 ~~~
 
 The user settings are small and usually read with the profile. Books are shared records, while `savedBooks` stores relationship-specific date and status. The unique index rejects duplicate saves for the same user and book.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

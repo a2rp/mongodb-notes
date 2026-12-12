@@ -178,3 +178,7 @@ db.deliveries.find({
 ~~~
 
 The validator keeps the important fields typed consistently. The range query compares actual dates, and `proofUrl` can be either absent or explicitly null.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [BSON types](https://www.mongodb.com/docs/manual/reference/bson-types/)

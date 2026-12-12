@@ -141,3 +141,7 @@ printjson(changes.next().documentKey)
 ~~~
 
 The TTL setting defines automatic retention for the collection. The stream example requires a supported replica set or sharded deployment and is intended for a practice environment. A production consumer should include reconnect, retry, and idempotency behavior.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

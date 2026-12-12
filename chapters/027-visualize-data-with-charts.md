@@ -46,3 +46,7 @@ Grant only the data access needed. A dashboard can reveal sensitive fields if it
 **Challenge:** Plan a dashboard for a training platform.
 
 **Solution:** Create a course-enrollment data source, add a bar chart of active enrollment by course, add a line chart of new enrollments by month, include a total active learner metric, label date ranges and units, and restrict access to the intended team.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

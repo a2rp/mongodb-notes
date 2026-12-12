@@ -158,3 +158,7 @@ async function readinessHandler(client, response) {
 ~~~
 
 The shared client should be created during application startup and closed during graceful shutdown. The endpoint reports only a simple status, while server-side logs avoid connection secrets and document contents.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

@@ -136,3 +136,7 @@ try {
 ~~~
 
 The transfer commits only after both updates match a wallet. Any thrown error leads to an abort, preserving the all-or-nothing behavior.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB write operations](https://www.mongodb.com/docs/manual/crud/); [Transactions](https://www.mongodb.com/docs/manual/core/transactions/)

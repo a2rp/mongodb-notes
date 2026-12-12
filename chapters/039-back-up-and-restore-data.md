@@ -107,3 +107,7 @@ Write-Host "Verify collections, counts, indexes, sample records, and application
 ~~~
 
 Run this only with a disposable test target. Keep both connection strings outside the script and never point the restore command at a production target during practice.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB replication](https://www.mongodb.com/docs/manual/replication/); [MongoDB operations](https://www.mongodb.com/docs/manual/administration/)

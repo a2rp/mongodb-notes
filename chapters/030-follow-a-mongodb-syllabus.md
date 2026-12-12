@@ -31,3 +31,7 @@ For each stage, save a small example, explain the query in plain language, and t
 **Challenge:** Define a capstone that proves the syllabus skills.
 
 **Solution:** Build a course enrollment database with validated course and enrollment documents, unique course codes, a useful index on enrollment filters, CRUD operations through a server-side Node driver, and an aggregation report of active learners by course. Include tests for invalid data and verify that public routes return only authorized fields.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

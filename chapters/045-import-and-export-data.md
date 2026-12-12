@@ -135,3 +135,7 @@ Write-Host "Check the row count, field values, encoding, and whether studentId h
 ~~~
 
 The test database prevents an exercise from changing production data. Before using the output, compare counts, inspect representative rows, confirm types, and verify that no sensitive fields were exported.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

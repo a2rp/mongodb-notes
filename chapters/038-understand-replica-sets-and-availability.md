@@ -99,3 +99,7 @@ db.orders.insertOne(
 ~~~
 
 If the client times out, check whether the stable `_id` already exists before retrying. A duplicate key then signals that the original insert likely succeeded, rather than creating a second order. The application should still handle other possible failures explicitly.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB replication](https://www.mongodb.com/docs/manual/replication/); [MongoDB operations](https://www.mongodb.com/docs/manual/administration/)

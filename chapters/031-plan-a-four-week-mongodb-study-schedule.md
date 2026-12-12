@@ -45,3 +45,7 @@ Build a small learning platform database, solve the exam, test edge cases, docum
 **Challenge:** Make a one-week revision plan after finishing the course.
 
 **Solution:** Day 1 review CRUD; Day 2 solve query filters; Day 3 rebuild two aggregation pipelines; Day 4 inspect indexes and validation; Day 5 complete the capstone report and explain each stage without notes. Record mistakes and repeat only the weak topics.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

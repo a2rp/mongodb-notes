@@ -95,3 +95,7 @@ db.events.find({ eventType: "login" })
 ~~~
 
 Before adopting the key, test cardinality, write distribution, tenant sizes, and query shapes. If one tenant dominates the workload, the key may still need refinement. Compare targeted and scatter-gather behavior on a representative sharded test cluster.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB replication](https://www.mongodb.com/docs/manual/replication/); [MongoDB operations](https://www.mongodb.com/docs/manual/administration/)

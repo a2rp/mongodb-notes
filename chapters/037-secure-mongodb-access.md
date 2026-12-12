@@ -149,3 +149,7 @@ try {
 ~~~
 
 Configure `MONGODB_URI` outside the source repository. The database user behind it should have only the access required by this application, and the deployment must trust and verify its TLS certificate.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB security](https://www.mongodb.com/docs/manual/security/); [Authorization](https://www.mongodb.com/docs/manual/core/authorization/)

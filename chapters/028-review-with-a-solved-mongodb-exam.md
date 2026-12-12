@@ -47,3 +47,7 @@ db.enrollments.aggregate([
 ~~~
 
 The pipeline filters first, groups by course, sorts deterministically, limits results, and gives the key a readable output name.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB developer resources](https://www.mongodb.com/docs/)

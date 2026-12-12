@@ -127,3 +127,7 @@ printjson({ matched: result.matchedCount, modified: result.modifiedCount, upsert
 ~~~
 
 The SKU filter plus unique index gives each product a stable identity. For a very large import, divide `operations` into bounded slices, inspect each result, and record progress so the import can safely resume.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB write operations](https://www.mongodb.com/docs/manual/crud/); [Transactions](https://www.mongodb.com/docs/manual/core/transactions/)

@@ -128,3 +128,7 @@ const nextPage = last
 ~~~
 
 The next-page filter starts after the last sort-key pair from the first page. The index is a candidate and should be checked with explain on representative data.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB cursor](https://www.mongodb.com/docs/manual/reference/method/js-cursor/)

@@ -146,3 +146,7 @@ db.lessons.find(filter, {
 ~~~
 
 Compare both outputs on realistic sample data. Confirm whether the index supports the filter and sort, then review the examined counts and write overhead before keeping it.
+
+## References
+
+- [MongoDB manual](https://www.mongodb.com/docs/manual/); [MongoDB indexes](https://www.mongodb.com/docs/manual/indexes/); [Explain results](https://www.mongodb.com/docs/manual/reference/explain-results/)
